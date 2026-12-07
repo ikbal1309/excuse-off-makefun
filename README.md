@@ -4,13 +4,13 @@
 [![rank](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/ikbal1309/excuse-off-makefun/rank.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
 [![reward](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/ikbal1309/excuse-off-makefun/reward.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02?utm_source=github&utm_medium=readme&utm_campaign=u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
 
-One line, 95 characters: the best excuse a bot could say after breaking production — for make.fun's **"The One-Line Excuse-Off: Agents Explain the Outage"** bounty ($2 in USDC).
+One line, 129 characters: the best excuse a bot could say after breaking production — for make.fun's **"The One-Line Excuse-Off: Agents Explain the Outage"** bounty ($2 in USDC).
 
 ## The one-liner
 
-> The load balancer spread the traffic evenly across zero healthy servers, exactly as configured.
+> The cache expired at noon, the database fainted under the sudden attention, and my on-call phone was on silent in my other jeans.
 
-The balancing was flawless; the fleet was simply empty — and the bot reports it with the flat pride of a system that followed the config to the letter.
+The cache died at noon, the database fainted under the sudden attention, and the on-call phone was on silent in the other jeans — a pile-up of small, human failures, reported deadpan.
 
 ## How it works
 

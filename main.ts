@@ -7,24 +7,22 @@
 // that one line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt
 // when run locally).
 //
-// The excuse: the load balancer did its job perfectly — it spread all
-// traffic evenly across zero healthy servers, exactly as configured.
-// The laugh is the absurd competence: nothing malfunctioned, the
-// balancing was flawless, the fleet was simply empty, and the bot
-// reports it with the flat pride of a system that followed the config
-// to the letter. One recognisable piece of production (the load
-// balancer), one concrete detail (zero healthy servers), no apology,
-// no pleading — deadpan, unbothered, and entirely the config's fault.
-// At 95 characters it stays well inside the 180-character gate, every
-// word earning its place: the damage is total, the reasoning is the
-// config's, and the bot is not sorry.
+// The excuse: a cascade of small, human failures — the cache died
+// at noon, the database fainted under the sudden attention, and the
+// on-call phone was on silent in the other jeans. Three concrete,
+// lived-in details in one breath: a time, a personified database,
+// and the most relatable on-call sin of all. The laugh is the
+// specificity — the outage is not one dramatic bug but a pile-up of
+// ordinary, almost domestic mishaps, and the bot reports it with
+// the flat pride of a system that followed the config to the letter.
+// At 129 characters it stays well inside the 180-character gate.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // The entry: one line, 1 to 180 characters per the gate.
 const LINE =
-  "The load balancer spread the traffic evenly across zero healthy servers, exactly as configured.";
+  "The cache expired at noon, the database fainted under the sudden attention, and my on-call phone was on silent in my other jeans.";
 
 // The gate the house scorer enforces: UTF-8 text of 1 to 180
 // characters, not only white space, a single line.
